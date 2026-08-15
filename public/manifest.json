@@ -1,0 +1,112 @@
+{
+  "name": "1GoApp - Portal Kerajaan Terpusat",
+  "short_name": "1GoApp",
+  "description": "Satu aplikasi untuk semua perkhidmatan kerajaan Malaysia. Akses semua perkhidmatan dalam satu platform PWA.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#0056a0",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "ms",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/icons/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["government", "utilities", "productivity"],
+  "screenshots": [
+    {
+      "src": "/screenshots/home-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Laman utama 1GoApp"
+    },
+    {
+      "src": "/screenshots/home-narrow.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Laman utama 1GoApp (mobile)"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "JPN - Pendaftaran Negara",
+      "short_name": "JPN",
+      "description": "Akses perkhidmatan JPN",
+      "url": "/perkhidmatan/jpn",
+      "icons": [{ "src": "/icons/jpn.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "JPJ - Pengangkutan Jalan",
+      "short_name": "JPJ",
+      "description": "Akses perkhidmatan JPJ",
+      "url": "/perkhidmatan/jpj",
+      "icons": [{ "src": "/icons/jpj.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "LHDN - Hasil Dalam Negeri",
+      "short_name": "LHDN",
+      "description": "Akses perkhidmatan LHDN",
+      "url": "/perkhidmatan/lhdn",
+      "icons": [{ "src": "/icons/lhdn.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "KWSP - Simpanan Pekerja",
+      "short_name": "KWSP",
+      "description": "Akses perkhidmatan KWSP",
+      "url": "/perkhidmatan/epf",
+      "icons": [{ "src": "/icons/epf.png", "sizes": "192x192" }]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
